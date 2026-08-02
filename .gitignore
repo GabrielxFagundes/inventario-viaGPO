@@ -1,0 +1,14 @@
+# Configuracao local com caminhos/IPs reais da rede interna - NUNCA versionar
+scripts/config.local.ps1
+scripts/config.local.bat
+
+# Dados de inventario reais (caso alguem rode local dentro do repo por engano)
+dados/
+*.csv
+!exemplo*.csv
+
+# Lixo comum de SO / editores
+.DS_Store
+Thumbs.db
+*.log
+.vscode/

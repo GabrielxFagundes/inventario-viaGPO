@@ -1,0 +1,7 @@
+# Copie este arquivo para "config.local.ps1" na mesma pasta e ajuste o valor
+# abaixo para o caminho real do seu compartilhamento de rede.
+#
+# config.local.ps1 NAO deve ser commitado (ja esta no .gitignore) -
+# e o unico lugar onde o caminho real da sua rede interna deve aparecer.
+
+$ServidorInventario = "\\SEU-IP-OU-SERVIDOR\compart\Script\inventario"

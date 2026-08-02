@@ -1,0 +1,7 @@
+:: Copie este arquivo para "config.local.bat" na mesma pasta e ajuste o valor
+:: abaixo para o caminho real do seu compartilhamento de rede.
+::
+:: config.local.bat NAO deve ser commitado (ja esta no .gitignore) -
+:: e o unico lugar onde o caminho real da sua rede interna deve aparecer.
+
+set SERVIDOR_INVENTARIO=\\SEU-IP-OU-SERVIDOR\compart\Script\inventario
